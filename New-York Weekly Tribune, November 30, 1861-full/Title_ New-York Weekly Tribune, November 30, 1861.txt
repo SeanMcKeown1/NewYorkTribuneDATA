@@ -1,0 +1,13 @@
+﻿Title: New-York Weekly Tribune, November 30, 1861
+Editor: Horace Greeley (1811–1872)
+Place of Publication: New York
+Date of Publication: 1861
+Library: University of Pennsylvania, Kislak Center for Special Collections, Rare Books and Manuscripts
+Shelfmark: Ms. Oversize 1
+
+
+Colenda Entry: https://colenda.library.upenn.edu/catalog/81431-p3dj5935m
+IIIF Manifest: https://colenda.library.upenn.edu/items/ark:/81431/p3dj5935m/manifest
+
+
+For which metadata is included in my spreadsheet, I decided to include file names, page numbers, headlines, publisher keywords, and publication date. This done so the files can be found in the order they are original, and have that order as part of the contest. The headline, and key words allow it to be associated with other works on the same topic. Finally, publication date and publisher provides the general timeframe and creator. There is only two pages on Colenda despite the inperson item having 8 total pages (two per photo taken).
